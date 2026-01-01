@@ -4,6 +4,8 @@ A collaborative AI system where multiple language models work together as a coun
 
 Think of it like having a board meeting with different AI experts, where they debate, rank each other's ideas, and come to a consensus.
 
+<img width="1216" height="1297" alt="image" src="https://github.com/user-attachments/assets/9bb4b2c0-0db9-4bf7-953a-7353b9724ca4" />
+
 ## How It Works
 
 The council operates in three stages:

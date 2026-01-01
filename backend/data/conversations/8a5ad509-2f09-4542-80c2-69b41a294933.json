@@ -1,0 +1,14 @@
+{
+  "id": "8a5ad509-2f09-4542-80c2-69b41a294933",
+  "title": "Informal Greeting Example",
+  "messages": [
+    {
+      "id": "76fabd13-3387-4bf1-93d9-debac22af203",
+      "role": "user",
+      "content": "yo yo!",
+      "timestamp": "2026-01-01T15:06:45.006Z"
+    }
+  ],
+  "createdAt": "2026-01-01T15:06:42.112Z",
+  "updatedAt": "2026-01-01T15:06:48.283Z"
+}

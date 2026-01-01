@@ -1,0 +1,38 @@
+{
+  "id": "76c10757-f8f3-468f-bc30-3ecc60e592c1",
+  "title": "New Conversation",
+  "messages": [
+    {
+      "id": "bd1aec70-3721-4bef-9590-873c6b094bf9",
+      "role": "user",
+      "content": "what is the capital of paris",
+      "timestamp": "2026-01-01T14:47:46.415Z"
+    },
+    {
+      "id": "383c60a6-7577-4827-b19a-3019e6c468a1",
+      "role": "user",
+      "content": "what is the capital of paris",
+      "timestamp": "2026-01-01T14:49:08.183Z"
+    },
+    {
+      "id": "e2140d29-d4e4-409a-bb1c-76449d6dc46d",
+      "role": "user",
+      "content": "what is the capital of paris",
+      "timestamp": "2026-01-01T15:03:08.565Z"
+    },
+    {
+      "id": "f96a472b-db35-4924-8dad-ce26d3359dcf",
+      "role": "user",
+      "content": "what is the capital of paris",
+      "timestamp": "2026-01-01T15:04:39.190Z"
+    },
+    {
+      "id": "bb08482a-4553-454a-9b54-2f45c686d653",
+      "role": "user",
+      "content": "what is the capital of paris",
+      "timestamp": "2026-01-01T15:05:49.032Z"
+    }
+  ],
+  "createdAt": "2026-01-01T14:47:39.584Z",
+  "updatedAt": "2026-01-01T15:05:49.032Z"
+}
